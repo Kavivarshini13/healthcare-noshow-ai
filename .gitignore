@@ -1,0 +1,14 @@
+# Dependencies
+frontend/node_modules/
+backend/__pycache__/
+backend/**/__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Generated ML artifacts (rebuilt automatically on first boot if absent)
+backend/artifacts/
+
+# Environment files
+.env
+.env.local
